@@ -1,0 +1,5 @@
+Patient_ID,Date,Risk_Level,Department,Age,Systolic_BP,Diastolic_BP,Heart_Rate,Temperature,Oxygen_Sat,Chest_Pain,Shortness_of_Breath,Dizziness,Vomiting
+PT-1001,2026-02-15 02:02,2,1,45,120,80,72,98.6,98,1,0,0,0
+PT-1001,2026-02-15 02:10,0,2,45,120,80,72,98.6,98,0,0,1,0
+PT-1044,2026-02-15 02:11,2,2,45,120,80,72,98.6,74,0,0,1,0
+PT-1044,2026-02-15 02:11,2,2,46,141,118,73,100.83,81,0,0,1,0
